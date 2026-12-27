@@ -1,0 +1,6 @@
+{
+	"navigationFallback": {
+		"rewrite": "/index.html",
+		"exclude": ["/api/*", "/_app/*", "/*.{png,jpg,svg,ico,css,js}"]
+	}
+}
